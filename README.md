@@ -1,6 +1,8 @@
 # 🌲 ForestAI Scanner
 
-> AI readiness scanner for Canadian SMEs — built at the Replit Agent 4 Buildathon 2025.
+> AI readiness scanner for Canadian SMEs — built at the Replit Agent 4 Buildathon 2026.
+>
+> The source code is in a private repository.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-1B4FD8?style=flat-square)](https://forest-ai-assessment.replit.app)
 [![Built with Claude](https://img.shields.io/badge/Built_with-Claude_API-black?style=flat-square)](https://anthropic.com)
@@ -31,7 +33,8 @@ ForestAI Scanner helps Canadian small and medium businesses assess their AI read
 - **Replit Agent 4** — Development and deployment
 - **Resend** — Email delivery
 - **jsPDF** — PDF generation
-- **Vanilla JS / HTML / CSS** — Frontend
+- **TypeScript, React, Vite** — Frontend
+- **Node.js, Express, PostgreSQL** — Backend
 
 ---
 
